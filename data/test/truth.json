@@ -1,0 +1,1142 @@
+[
+ {
+  "file": "test_00.jpg",
+  "layout": "A",
+  "lang": "it",
+  "trap": "ok",
+  "scan_quality": "tidy",
+  "fields": {
+   "company_name": "Meccanica Solari S.r.l.",
+   "document_number": "INV-08922",
+   "issue_date": "2026-05-07",
+   "due_date": "2026-06-06",
+   "purchase_order": "PO-2026-5831",
+   "tax_id": "IT39076013554",
+   "currency": "EUR",
+   "subtotal": "4591.06",
+   "tax_amount": "1010.03",
+   "total_amount": "5601.09"
+  }
+ },
+ {
+  "file": "test_01.jpg",
+  "layout": "B",
+  "lang": "it",
+  "trap": "ok",
+  "scan_quality": "rough",
+  "fields": {
+   "company_name": "Oleodinamica Ferri S.r.l.",
+   "document_number": "2026/6836",
+   "issue_date": "2026-08-14",
+   "due_date": "2026-09-13",
+   "purchase_order": "PO-2026-3894",
+   "tax_id": "IT96558777254",
+   "currency": "EUR",
+   "subtotal": "940.86",
+   "tax_amount": "206.99",
+   "total_amount": "1147.85"
+  }
+ },
+ {
+  "file": "test_02.jpg",
+  "layout": "C",
+  "lang": "it",
+  "trap": "ok",
+  "scan_quality": "ordinary",
+  "fields": {
+   "company_name": "Torneria Pezzoli S.n.c.",
+   "document_number": "FT-2026-6181",
+   "issue_date": "2026-01-14",
+   "due_date": "2026-03-15",
+   "purchase_order": "ODA-05254",
+   "tax_id": "IT73423402921",
+   "currency": "EUR",
+   "subtotal": "8692.63",
+   "tax_amount": "1912.38",
+   "total_amount": "10605.01"
+  }
+ },
+ {
+  "file": "test_03.jpg",
+  "layout": "D",
+  "lang": "it",
+  "trap": "ok",
+  "scan_quality": "rough",
+  "fields": {
+   "company_name": "Cuscinetti Bardi S.p.A.",
+   "document_number": "FT-2026-1038",
+   "issue_date": "2026-04-16",
+   "due_date": null,
+   "purchase_order": "PO-2026-7240",
+   "tax_id": "IT17320569894",
+   "currency": "EUR",
+   "subtotal": "14666.34",
+   "tax_amount": "3226.59",
+   "total_amount": "17892.93"
+  }
+ },
+ {
+  "file": "test_04.jpg",
+  "layout": "E",
+  "lang": "it",
+  "trap": "ok",
+  "scan_quality": "ordinary",
+  "fields": {
+   "company_name": "Meccanica Solari S.r.l.",
+   "document_number": "INV-07885",
+   "issue_date": "2026-04-15",
+   "due_date": "2026-05-15",
+   "purchase_order": "ODA-04524",
+   "tax_id": "IT30935198033",
+   "currency": "EUR",
+   "subtotal": "13274.64",
+   "tax_amount": "2920.42",
+   "total_amount": "16195.06"
+  }
+ },
+ {
+  "file": "test_05.jpg",
+  "layout": "F",
+  "lang": "it",
+  "trap": "bad_total",
+  "scan_quality": "tidy",
+  "fields": {
+   "company_name": "Meccanica Solari S.r.l.",
+   "document_number": "FT-2026-5686",
+   "issue_date": "2026-08-18",
+   "due_date": "2026-10-02",
+   "purchase_order": "PO-2026-4535",
+   "tax_id": "IT31046121021",
+   "currency": "EUR",
+   "subtotal": "10775.18",
+   "tax_amount": "2370.54",
+   "total_amount": "13154.72"
+  }
+ },
+ {
+  "file": "test_06.jpg",
+  "layout": "G",
+  "lang": "it",
+  "trap": "missing_po",
+  "scan_quality": "ordinary",
+  "fields": {
+   "company_name": "Cuscinetti Bardi S.p.A.",
+   "document_number": "INV-05126",
+   "issue_date": "2026-05-24",
+   "due_date": "2026-07-23",
+   "purchase_order": null,
+   "tax_id": "IT68220252404",
+   "currency": "EUR",
+   "subtotal": "5181.18",
+   "tax_amount": "1139.86",
+   "total_amount": "6321.04"
+  }
+ },
+ {
+  "file": "test_07.jpg",
+  "layout": "A",
+  "lang": "it",
+  "trap": "bad_vat",
+  "scan_quality": "tidy",
+  "fields": {
+   "company_name": "Oleodinamica Ferri S.r.l.",
+   "document_number": "R001110",
+   "issue_date": "2026-04-22",
+   "due_date": "2026-06-21",
+   "purchase_order": "ODA-02697",
+   "tax_id": "IT36727802560",
+   "currency": "EUR",
+   "subtotal": "7797.46",
+   "tax_amount": "1715.44",
+   "total_amount": "9512.90"
+  }
+ },
+ {
+  "file": "test_08.jpg",
+  "layout": "B",
+  "lang": "de",
+  "trap": "ok",
+  "scan_quality": "tidy",
+  "fields": {
+   "company_name": "Lindner Antriebstechnik AG",
+   "document_number": "2026/9321",
+   "issue_date": "2026-07-08",
+   "due_date": "2026-08-07",
+   "purchase_order": "PO-2026-5108",
+   "tax_id": "DE877218780",
+   "currency": "EUR",
+   "subtotal": "14282.06",
+   "tax_amount": "2713.59",
+   "total_amount": "16995.65"
+  }
+ },
+ {
+  "file": "test_09.jpg",
+  "layout": "C",
+  "lang": "de",
+  "trap": "ok",
+  "scan_quality": "rough",
+  "fields": {
+   "company_name": "Keller Dichtungen GmbH",
+   "document_number": "INV-02982",
+   "issue_date": "2026-03-04",
+   "due_date": null,
+   "purchase_order": "ODA-03470",
+   "tax_id": "DE999380104",
+   "currency": "EUR",
+   "subtotal": "1291.08",
+   "tax_amount": "245.31",
+   "total_amount": "1536.39"
+  }
+ },
+ {
+  "file": "test_10.jpg",
+  "layout": "D",
+  "lang": "de",
+  "trap": "ok",
+  "scan_quality": "ordinary",
+  "fields": {
+   "company_name": "Hartmann Werkzeugbau GmbH",
+   "document_number": "R003790",
+   "issue_date": "2026-01-05",
+   "due_date": null,
+   "purchase_order": "45000600",
+   "tax_id": "DE178124868",
+   "currency": "EUR",
+   "subtotal": "14175.05",
+   "tax_amount": "2693.26",
+   "total_amount": "16868.31"
+  }
+ },
+ {
+  "file": "test_11.jpg",
+  "layout": "E",
+  "lang": "de",
+  "trap": "ok",
+  "scan_quality": "ordinary",
+  "fields": {
+   "company_name": "Lindner Antriebstechnik AG",
+   "document_number": "R005567",
+   "issue_date": "2026-09-28",
+   "due_date": "2026-11-12",
+   "purchase_order": "PO-2026-9757",
+   "tax_id": "DE234352682",
+   "currency": "EUR",
+   "subtotal": "2700.71",
+   "tax_amount": "513.13",
+   "total_amount": "3213.84"
+  }
+ },
+ {
+  "file": "test_12.jpg",
+  "layout": "F",
+  "lang": "de",
+  "trap": "ok",
+  "scan_quality": "rough",
+  "fields": {
+   "company_name": "Hartmann Werkzeugbau GmbH",
+   "document_number": "INV-07132",
+   "issue_date": "2026-03-01",
+   "due_date": "2026-04-15",
+   "purchase_order": "PO-2026-5410",
+   "tax_id": "DE754778301",
+   "currency": "EUR",
+   "subtotal": "8337.24",
+   "tax_amount": "1584.08",
+   "total_amount": "9921.32"
+  }
+ },
+ {
+  "file": "test_13.jpg",
+  "layout": "G",
+  "lang": "de",
+  "trap": "bad_total",
+  "scan_quality": "tidy",
+  "fields": {
+   "company_name": "Keller Dichtungen GmbH",
+   "document_number": "2026/0858",
+   "issue_date": "2026-06-10",
+   "due_date": null,
+   "purchase_order": "ODA-09642",
+   "tax_id": "DE409496437",
+   "currency": "EUR",
+   "subtotal": "21114.08",
+   "tax_amount": "4011.68",
+   "total_amount": "25098.76"
+  }
+ },
+ {
+  "file": "test_14.jpg",
+  "layout": "A",
+  "lang": "fr",
+  "trap": "missing_po",
+  "scan_quality": "tidy",
+  "fields": {
+   "company_name": "Fonderie Marchand SARL",
+   "document_number": "INV-08678",
+   "issue_date": "2026-08-29",
+   "due_date": "2026-09-28",
+   "purchase_order": null,
+   "tax_id": "FR95657488774",
+   "currency": "EUR",
+   "subtotal": "8671.00",
+   "tax_amount": "1734.20",
+   "total_amount": "10405.20"
+  }
+ },
+ {
+  "file": "test_15.jpg",
+  "layout": "B",
+  "lang": "it",
+  "trap": "bad_vat",
+  "scan_quality": "ordinary",
+  "fields": {
+   "company_name": "Meccanica Solari S.r.l.",
+   "document_number": "FT-2026-5464",
+   "issue_date": "2026-06-13",
+   "due_date": "2026-07-28",
+   "purchase_order": "ODA-07057",
+   "tax_id": "IT71410223196",
+   "currency": "EUR",
+   "subtotal": "13402.48",
+   "tax_amount": "2948.55",
+   "total_amount": "16351.03"
+  }
+ },
+ {
+  "file": "test_16.jpg",
+  "layout": "C",
+  "lang": "fr",
+  "trap": "ok",
+  "scan_quality": "rough",
+  "fields": {
+   "company_name": "Fonderie Marchand SARL",
+   "document_number": "FT-2026-2314",
+   "issue_date": "2026-02-09",
+   "due_date": "2026-04-10",
+   "purchase_order": "45004506",
+   "tax_id": "FR09973667083",
+   "currency": "EUR",
+   "subtotal": "14298.99",
+   "tax_amount": "2859.80",
+   "total_amount": "17158.79"
+  }
+ },
+ {
+  "file": "test_17.jpg",
+  "layout": "D",
+  "lang": "fr",
+  "trap": "ok",
+  "scan_quality": "tidy",
+  "fields": {
+   "company_name": "Visserie Delorme SAS",
+   "document_number": "R006159",
+   "issue_date": "2026-06-12",
+   "due_date": "2026-08-11",
+   "purchase_order": "ODA-05008",
+   "tax_id": "FR81630265966",
+   "currency": "EUR",
+   "subtotal": "7817.18",
+   "tax_amount": "1563.44",
+   "total_amount": "9380.62"
+  }
+ },
+ {
+  "file": "test_18.jpg",
+  "layout": "E",
+  "lang": "fr",
+  "trap": "ok",
+  "scan_quality": "ordinary",
+  "fields": {
+   "company_name": "Fonderie Marchand SARL",
+   "document_number": "FT-2026-1310",
+   "issue_date": "2026-03-18",
+   "due_date": "2026-05-17",
+   "purchase_order": "PO-2026-3018",
+   "tax_id": "FR61535929370",
+   "currency": "EUR",
+   "subtotal": "10628.86",
+   "tax_amount": "2125.77",
+   "total_amount": "12754.63"
+  }
+ },
+ {
+  "file": "test_19.jpg",
+  "layout": "F",
+  "lang": "fr",
+  "trap": "ok",
+  "scan_quality": "ordinary",
+  "fields": {
+   "company_name": "Fonderie Marchand SARL",
+   "document_number": "INV-03307",
+   "issue_date": "2026-11-29",
+   "due_date": "2027-01-28",
+   "purchase_order": "PO-2026-9224",
+   "tax_id": "FR24751292657",
+   "currency": "EUR",
+   "subtotal": "1497.63",
+   "tax_amount": "299.53",
+   "total_amount": "1797.16"
+  }
+ },
+ {
+  "file": "test_20.jpg",
+  "layout": "G",
+  "lang": "fr",
+  "trap": "ok",
+  "scan_quality": "ordinary",
+  "fields": {
+   "company_name": "Visserie Delorme SAS",
+   "document_number": "2026/7080",
+   "issue_date": "2026-04-04",
+   "due_date": "2026-05-19",
+   "purchase_order": "45007498",
+   "tax_id": "FR56210697603",
+   "currency": "EUR",
+   "subtotal": "10159.61",
+   "tax_amount": "2031.92",
+   "total_amount": "12191.53"
+  }
+ },
+ {
+  "file": "test_21.jpg",
+  "layout": "A",
+  "lang": "en",
+  "trap": "bad_total",
+  "scan_quality": "tidy",
+  "fields": {
+   "company_name": "Alder Valve Company Ltd",
+   "document_number": "2026/9073",
+   "issue_date": "2026-06-04",
+   "due_date": null,
+   "purchase_order": "PO-2026-1981",
+   "tax_id": "GB933162092",
+   "currency": "GBP",
+   "subtotal": "8552.96",
+   "tax_amount": "1710.59",
+   "total_amount": "10236.55"
+  }
+ },
+ {
+  "file": "test_22.jpg",
+  "layout": "B",
+  "lang": "en",
+  "trap": "missing_po",
+  "scan_quality": "rough",
+  "fields": {
+   "company_name": "Northgate Fasteners Ltd",
+   "document_number": "2026/5402",
+   "issue_date": "2026-07-13",
+   "due_date": "2026-08-27",
+   "purchase_order": null,
+   "tax_id": "GB018717132",
+   "currency": "GBP",
+   "subtotal": "4963.85",
+   "tax_amount": "992.77",
+   "total_amount": "5956.62"
+  }
+ },
+ {
+  "file": "test_23.jpg",
+  "layout": "C",
+  "lang": "it",
+  "trap": "bad_vat",
+  "scan_quality": "tidy",
+  "fields": {
+   "company_name": "Torneria Pezzoli S.n.c.",
+   "document_number": "INV-08818",
+   "issue_date": "2026-07-13",
+   "due_date": "2026-09-11",
+   "purchase_order": "45003328",
+   "tax_id": "IT18913460676",
+   "currency": "EUR",
+   "subtotal": "8748.33",
+   "tax_amount": "1924.63",
+   "total_amount": "10672.96"
+  }
+ },
+ {
+  "file": "test_24.jpg",
+  "layout": "D",
+  "lang": "en",
+  "trap": "ok",
+  "scan_quality": "tidy",
+  "fields": {
+   "company_name": "Penrose Hydraulics Ltd",
+   "document_number": "INV-02187",
+   "issue_date": "2026-11-14",
+   "due_date": "2027-01-13",
+   "purchase_order": "45008557",
+   "tax_id": "GB810233538",
+   "currency": "GBP",
+   "subtotal": "6009.12",
+   "tax_amount": "1201.82",
+   "total_amount": "7210.94"
+  }
+ },
+ {
+  "file": "test_25.jpg",
+  "layout": "E",
+  "lang": "en",
+  "trap": "ok",
+  "scan_quality": "rough",
+  "fields": {
+   "company_name": "Alder Valve Company Ltd",
+   "document_number": "INV-03319",
+   "issue_date": "2026-09-05",
+   "due_date": "2026-11-04",
+   "purchase_order": "45003154",
+   "tax_id": "GB834000537",
+   "currency": "GBP",
+   "subtotal": "12868.35",
+   "tax_amount": "2573.67",
+   "total_amount": "15442.02"
+  }
+ },
+ {
+  "file": "test_26.jpg",
+  "layout": "F",
+  "lang": "en",
+  "trap": "ok",
+  "scan_quality": "ordinary",
+  "fields": {
+   "company_name": "Northgate Fasteners Ltd",
+   "document_number": "R000448",
+   "issue_date": "2026-02-26",
+   "due_date": null,
+   "purchase_order": "45005172",
+   "tax_id": "GB290906118",
+   "currency": "GBP",
+   "subtotal": "11097.00",
+   "tax_amount": "2219.40",
+   "total_amount": "13316.40"
+  }
+ },
+ {
+  "file": "test_27.jpg",
+  "layout": "G",
+  "lang": "en",
+  "trap": "ok",
+  "scan_quality": "tidy",
+  "fields": {
+   "company_name": "Northgate Fasteners Ltd",
+   "document_number": "FT-2026-2729",
+   "issue_date": "2026-06-12",
+   "due_date": null,
+   "purchase_order": "ODA-04103",
+   "tax_id": "GB184277237",
+   "currency": "GBP",
+   "subtotal": "15217.78",
+   "tax_amount": "3043.56",
+   "total_amount": "18261.34"
+  }
+ },
+ {
+  "file": "test_28.jpg",
+  "layout": "A",
+  "lang": "it",
+  "trap": "ok",
+  "scan_quality": "ordinary",
+  "fields": {
+   "company_name": "Meccanica Solari S.r.l.",
+   "document_number": "FT-2026-6330",
+   "issue_date": "2026-01-25",
+   "due_date": "2026-03-11",
+   "purchase_order": "45008282",
+   "tax_id": "IT21554045209",
+   "currency": "EUR",
+   "subtotal": "10751.36",
+   "tax_amount": "2365.30",
+   "total_amount": "13116.66"
+  }
+ },
+ {
+  "file": "test_29.jpg",
+  "layout": "B",
+  "lang": "it",
+  "trap": "bad_total",
+  "scan_quality": "tidy",
+  "fields": {
+   "company_name": "Oleodinamica Ferri S.r.l.",
+   "document_number": "R000876",
+   "issue_date": "2026-02-09",
+   "due_date": "2026-04-10",
+   "purchase_order": "45009783",
+   "tax_id": "IT68361690628",
+   "currency": "EUR",
+   "subtotal": "4185.36",
+   "tax_amount": "920.78",
+   "total_amount": "5079.14"
+  }
+ },
+ {
+  "file": "test_30.jpg",
+  "layout": "C",
+  "lang": "it",
+  "trap": "missing_po",
+  "scan_quality": "ordinary",
+  "fields": {
+   "company_name": "Meccanica Solari S.r.l.",
+   "document_number": "2026/3401",
+   "issue_date": "2026-08-05",
+   "due_date": null,
+   "purchase_order": null,
+   "tax_id": "IT40096654518",
+   "currency": "EUR",
+   "subtotal": "2844.40",
+   "tax_amount": "625.77",
+   "total_amount": "3470.17"
+  }
+ },
+ {
+  "file": "test_31.jpg",
+  "layout": "D",
+  "lang": "it",
+  "trap": "bad_vat",
+  "scan_quality": "rough",
+  "fields": {
+   "company_name": "Meccanica Solari S.r.l.",
+   "document_number": "2026/3709",
+   "issue_date": "2026-07-07",
+   "due_date": "2026-09-05",
+   "purchase_order": "PO-2026-3711",
+   "tax_id": "IT31393490436",
+   "currency": "EUR",
+   "subtotal": "12867.14",
+   "tax_amount": "2830.77",
+   "total_amount": "15697.91"
+  }
+ },
+ {
+  "file": "test_32.jpg",
+  "layout": "E",
+  "lang": "it",
+  "trap": "ok",
+  "scan_quality": "rough",
+  "fields": {
+   "company_name": "Torneria Pezzoli S.n.c.",
+   "document_number": "2026/6787",
+   "issue_date": "2026-01-26",
+   "due_date": "2026-03-12",
+   "purchase_order": "PO-2026-3743",
+   "tax_id": "IT83221076801",
+   "currency": "EUR",
+   "subtotal": "7765.82",
+   "tax_amount": "1708.48",
+   "total_amount": "9474.30"
+  }
+ },
+ {
+  "file": "test_33.jpg",
+  "layout": "F",
+  "lang": "it",
+  "trap": "ok",
+  "scan_quality": "tidy",
+  "fields": {
+   "company_name": "Cuscinetti Bardi S.p.A.",
+   "document_number": "2026/8736",
+   "issue_date": "2026-02-10",
+   "due_date": "2026-03-12",
+   "purchase_order": "PO-2026-2802",
+   "tax_id": "IT63730401443",
+   "currency": "EUR",
+   "subtotal": "6586.18",
+   "tax_amount": "1448.96",
+   "total_amount": "8035.14"
+  }
+ },
+ {
+  "file": "test_34.jpg",
+  "layout": "G",
+  "lang": "it",
+  "trap": "ok",
+  "scan_quality": "rough",
+  "fields": {
+   "company_name": "Oleodinamica Ferri S.r.l.",
+   "document_number": "FT-2026-9112",
+   "issue_date": "2026-08-19",
+   "due_date": null,
+   "purchase_order": "ODA-08450",
+   "tax_id": "IT11075771839",
+   "currency": "EUR",
+   "subtotal": "2426.44",
+   "tax_amount": "533.82",
+   "total_amount": "2960.26"
+  }
+ },
+ {
+  "file": "test_35.jpg",
+  "layout": "A",
+  "lang": "de",
+  "trap": "ok",
+  "scan_quality": "rough",
+  "fields": {
+   "company_name": "Hartmann Werkzeugbau GmbH",
+   "document_number": "INV-08663",
+   "issue_date": "2026-09-28",
+   "due_date": "2026-11-27",
+   "purchase_order": "45003506",
+   "tax_id": "DE919306766",
+   "currency": "EUR",
+   "subtotal": "6682.45",
+   "tax_amount": "1269.67",
+   "total_amount": "7952.12"
+  }
+ },
+ {
+  "file": "test_36.jpg",
+  "layout": "B",
+  "lang": "de",
+  "trap": "ok",
+  "scan_quality": "tidy",
+  "fields": {
+   "company_name": "Hartmann Werkzeugbau GmbH",
+   "document_number": "FT-2026-6245",
+   "issue_date": "2026-10-07",
+   "due_date": "2026-11-06",
+   "purchase_order": "45000872",
+   "tax_id": "DE281107366",
+   "currency": "EUR",
+   "subtotal": "3021.18",
+   "tax_amount": "574.02",
+   "total_amount": "3595.20"
+  }
+ },
+ {
+  "file": "test_37.jpg",
+  "layout": "C",
+  "lang": "de",
+  "trap": "bad_total",
+  "scan_quality": "ordinary",
+  "fields": {
+   "company_name": "Hartmann Werkzeugbau GmbH",
+   "document_number": "FT-2026-1668",
+   "issue_date": "2026-02-11",
+   "due_date": "2026-03-13",
+   "purchase_order": "45003528",
+   "tax_id": "DE005442820",
+   "currency": "EUR",
+   "subtotal": "6214.29",
+   "tax_amount": "1180.72",
+   "total_amount": "7495.01"
+  }
+ },
+ {
+  "file": "test_38.jpg",
+  "layout": "D",
+  "lang": "de",
+  "trap": "missing_po",
+  "scan_quality": "rough",
+  "fields": {
+   "company_name": "Keller Dichtungen GmbH",
+   "document_number": "R004915",
+   "issue_date": "2026-09-09",
+   "due_date": "2026-11-08",
+   "purchase_order": null,
+   "tax_id": "DE288721699",
+   "currency": "EUR",
+   "subtotal": "12429.69",
+   "tax_amount": "2361.64",
+   "total_amount": "14791.33"
+  }
+ },
+ {
+  "file": "test_39.jpg",
+  "layout": "E",
+  "lang": "it",
+  "trap": "bad_vat",
+  "scan_quality": "tidy",
+  "fields": {
+   "company_name": "Oleodinamica Ferri S.r.l.",
+   "document_number": "R003337",
+   "issue_date": "2026-04-15",
+   "due_date": null,
+   "purchase_order": "ODA-07499",
+   "tax_id": "IT92981474141",
+   "currency": "EUR",
+   "subtotal": "8617.32",
+   "tax_amount": "1895.81",
+   "total_amount": "10513.13"
+  }
+ },
+ {
+  "file": "test_40.jpg",
+  "layout": "F",
+  "lang": "de",
+  "trap": "ok",
+  "scan_quality": "rough",
+  "fields": {
+   "company_name": "Lindner Antriebstechnik AG",
+   "document_number": "R007320",
+   "issue_date": "2026-02-23",
+   "due_date": null,
+   "purchase_order": "45003190",
+   "tax_id": "DE375193561",
+   "currency": "EUR",
+   "subtotal": "11248.96",
+   "tax_amount": "2137.30",
+   "total_amount": "13386.26"
+  }
+ },
+ {
+  "file": "test_41.jpg",
+  "layout": "G",
+  "lang": "de",
+  "trap": "ok",
+  "scan_quality": "rough",
+  "fields": {
+   "company_name": "Lindner Antriebstechnik AG",
+   "document_number": "INV-09424",
+   "issue_date": "2026-02-04",
+   "due_date": "2026-03-21",
+   "purchase_order": "PO-2026-6547",
+   "tax_id": "DE871729030",
+   "currency": "EUR",
+   "subtotal": "14018.26",
+   "tax_amount": "2663.47",
+   "total_amount": "16681.73"
+  }
+ },
+ {
+  "file": "test_42.jpg",
+  "layout": "A",
+  "lang": "fr",
+  "trap": "ok",
+  "scan_quality": "tidy",
+  "fields": {
+   "company_name": "Visserie Delorme SAS",
+   "document_number": "INV-06004",
+   "issue_date": "2026-10-12",
+   "due_date": null,
+   "purchase_order": "45005320",
+   "tax_id": "FR24468475497",
+   "currency": "EUR",
+   "subtotal": "10800.28",
+   "tax_amount": "2160.06",
+   "total_amount": "12960.34"
+  }
+ },
+ {
+  "file": "test_43.jpg",
+  "layout": "B",
+  "lang": "fr",
+  "trap": "ok",
+  "scan_quality": "rough",
+  "fields": {
+   "company_name": "Roulements Garnier SAS",
+   "document_number": "2026/3300",
+   "issue_date": "2026-02-21",
+   "due_date": null,
+   "purchase_order": "PO-2026-7480",
+   "tax_id": "FR48601175383",
+   "currency": "EUR",
+   "subtotal": "16073.05",
+   "tax_amount": "3214.61",
+   "total_amount": "19287.66"
+  }
+ },
+ {
+  "file": "test_44.jpg",
+  "layout": "C",
+  "lang": "fr",
+  "trap": "ok",
+  "scan_quality": "ordinary",
+  "fields": {
+   "company_name": "Visserie Delorme SAS",
+   "document_number": "INV-05949",
+   "issue_date": "2026-05-11",
+   "due_date": "2026-06-25",
+   "purchase_order": "ODA-06380",
+   "tax_id": "FR15312283609",
+   "currency": "EUR",
+   "subtotal": "1320.38",
+   "tax_amount": "264.08",
+   "total_amount": "1584.46"
+  }
+ },
+ {
+  "file": "test_45.jpg",
+  "layout": "D",
+  "lang": "fr",
+  "trap": "bad_total",
+  "scan_quality": "ordinary",
+  "fields": {
+   "company_name": "Roulements Garnier SAS",
+   "document_number": "2026/2695",
+   "issue_date": "2026-11-24",
+   "due_date": "2026-12-24",
+   "purchase_order": "ODA-04481",
+   "tax_id": "FR83689260212",
+   "currency": "EUR",
+   "subtotal": "10779.99",
+   "tax_amount": "2156.00",
+   "total_amount": "13035.99"
+  }
+ },
+ {
+  "file": "test_46.jpg",
+  "layout": "E",
+  "lang": "fr",
+  "trap": "missing_po",
+  "scan_quality": "ordinary",
+  "fields": {
+   "company_name": "Fonderie Marchand SARL",
+   "document_number": "FT-2026-6435",
+   "issue_date": "2026-08-25",
+   "due_date": "2026-09-24",
+   "purchase_order": null,
+   "tax_id": "FR73131898655",
+   "currency": "EUR",
+   "subtotal": "16867.00",
+   "tax_amount": "3373.40",
+   "total_amount": "20240.40"
+  }
+ },
+ {
+  "file": "test_47.jpg",
+  "layout": "F",
+  "lang": "it",
+  "trap": "bad_vat",
+  "scan_quality": "ordinary",
+  "fields": {
+   "company_name": "Oleodinamica Ferri S.r.l.",
+   "document_number": "INV-07747",
+   "issue_date": "2026-11-11",
+   "due_date": "2027-01-10",
+   "purchase_order": "ODA-03006",
+   "tax_id": "IT77457954809",
+   "currency": "EUR",
+   "subtotal": "2384.10",
+   "tax_amount": "524.50",
+   "total_amount": "2908.60"
+  }
+ },
+ {
+  "file": "test_48.jpg",
+  "layout": "G",
+  "lang": "fr",
+  "trap": "ok",
+  "scan_quality": "ordinary",
+  "fields": {
+   "company_name": "Fonderie Marchand SARL",
+   "document_number": "R007076",
+   "issue_date": "2026-11-23",
+   "due_date": "2027-01-07",
+   "purchase_order": "45005388",
+   "tax_id": "FR64742811570",
+   "currency": "EUR",
+   "subtotal": "4755.78",
+   "tax_amount": "951.16",
+   "total_amount": "5706.94"
+  }
+ },
+ {
+  "file": "test_49.jpg",
+  "layout": "A",
+  "lang": "en",
+  "trap": "ok",
+  "scan_quality": "rough",
+  "fields": {
+   "company_name": "Northgate Fasteners Ltd",
+   "document_number": "R004614",
+   "issue_date": "2026-11-17",
+   "due_date": "2026-12-17",
+   "purchase_order": "PO-2026-0220",
+   "tax_id": "GB244915438",
+   "currency": "GBP",
+   "subtotal": "11300.24",
+   "tax_amount": "2260.05",
+   "total_amount": "13560.29"
+  }
+ },
+ {
+  "file": "test_50.jpg",
+  "layout": "B",
+  "lang": "en",
+  "trap": "ok",
+  "scan_quality": "rough",
+  "fields": {
+   "company_name": "Northgate Fasteners Ltd",
+   "document_number": "2026/5424",
+   "issue_date": "2026-10-24",
+   "due_date": "2026-12-08",
+   "purchase_order": "ODA-03268",
+   "tax_id": "GB170952659",
+   "currency": "GBP",
+   "subtotal": "7203.58",
+   "tax_amount": "1440.72",
+   "total_amount": "8644.30"
+  }
+ },
+ {
+  "file": "test_51.jpg",
+  "layout": "C",
+  "lang": "en",
+  "trap": "ok",
+  "scan_quality": "rough",
+  "fields": {
+   "company_name": "Penrose Hydraulics Ltd",
+   "document_number": "2026/9194",
+   "issue_date": "2026-06-18",
+   "due_date": null,
+   "purchase_order": "45008571",
+   "tax_id": "GB705891485",
+   "currency": "GBP",
+   "subtotal": "4423.44",
+   "tax_amount": "884.69",
+   "total_amount": "5308.13"
+  }
+ },
+ {
+  "file": "test_52.jpg",
+  "layout": "D",
+  "lang": "en",
+  "trap": "ok",
+  "scan_quality": "ordinary",
+  "fields": {
+   "company_name": "Alder Valve Company Ltd",
+   "document_number": "INV-04991",
+   "issue_date": "2026-02-04",
+   "due_date": null,
+   "purchase_order": "ODA-02045",
+   "tax_id": "GB721171909",
+   "currency": "GBP",
+   "subtotal": "8294.49",
+   "tax_amount": "1658.90",
+   "total_amount": "9953.39"
+  }
+ },
+ {
+  "file": "test_53.jpg",
+  "layout": "E",
+  "lang": "en",
+  "trap": "bad_total",
+  "scan_quality": "rough",
+  "fields": {
+   "company_name": "Northgate Fasteners Ltd",
+   "document_number": "FT-2026-4330",
+   "issue_date": "2026-09-01",
+   "due_date": "2026-10-31",
+   "purchase_order": "PO-2026-4619",
+   "tax_id": "GB982995900",
+   "currency": "GBP",
+   "subtotal": "17964.13",
+   "tax_amount": "3592.83",
+   "total_amount": "21529.96"
+  }
+ },
+ {
+  "file": "test_54.jpg",
+  "layout": "F",
+  "lang": "en",
+  "trap": "missing_po",
+  "scan_quality": "rough",
+  "fields": {
+   "company_name": "Alder Valve Company Ltd",
+   "document_number": "R002828",
+   "issue_date": "2026-08-27",
+   "due_date": null,
+   "purchase_order": null,
+   "tax_id": "GB287553969",
+   "currency": "GBP",
+   "subtotal": "11861.00",
+   "tax_amount": "2372.20",
+   "total_amount": "14233.20"
+  }
+ },
+ {
+  "file": "test_55.jpg",
+  "layout": "G",
+  "lang": "it",
+  "trap": "bad_vat",
+  "scan_quality": "tidy",
+  "fields": {
+   "company_name": "Cuscinetti Bardi S.p.A.",
+   "document_number": "2026/7358",
+   "issue_date": "2026-05-24",
+   "due_date": null,
+   "purchase_order": "45007805",
+   "tax_id": "IT07000481174",
+   "currency": "EUR",
+   "subtotal": "11132.70",
+   "tax_amount": "2449.19",
+   "total_amount": "13581.89"
+  }
+ },
+ {
+  "file": "test_56.jpg",
+  "layout": "A",
+  "lang": "it",
+  "trap": "ok",
+  "scan_quality": "ordinary",
+  "fields": {
+   "company_name": "Meccanica Solari S.r.l.",
+   "document_number": "FT-2026-1429",
+   "issue_date": "2026-11-29",
+   "due_date": "2026-12-29",
+   "purchase_order": "45004501",
+   "tax_id": "IT08451156015",
+   "currency": "EUR",
+   "subtotal": "6118.36",
+   "tax_amount": "1346.04",
+   "total_amount": "7464.40"
+  }
+ },
+ {
+  "file": "test_57.jpg",
+  "layout": "B",
+  "lang": "it",
+  "trap": "ok",
+  "scan_quality": "tidy",
+  "fields": {
+   "company_name": "Oleodinamica Ferri S.r.l.",
+   "document_number": "R000124",
+   "issue_date": "2026-04-15",
+   "due_date": null,
+   "purchase_order": "45008195",
+   "tax_id": "IT66850755431",
+   "currency": "EUR",
+   "subtotal": "3375.53",
+   "tax_amount": "742.62",
+   "total_amount": "4118.15"
+  }
+ },
+ {
+  "file": "test_58.jpg",
+  "layout": "C",
+  "lang": "it",
+  "trap": "ok",
+  "scan_quality": "ordinary",
+  "fields": {
+   "company_name": "Oleodinamica Ferri S.r.l.",
+   "document_number": "INV-08135",
+   "issue_date": "2026-08-04",
+   "due_date": "2026-09-18",
+   "purchase_order": "PO-2026-0637",
+   "tax_id": "IT89378875259",
+   "currency": "EUR",
+   "subtotal": "7220.30",
+   "tax_amount": "1588.47",
+   "total_amount": "8808.77"
+  }
+ },
+ {
+  "file": "test_59.jpg",
+  "layout": "D",
+  "lang": "it",
+  "trap": "ok",
+  "scan_quality": "ordinary",
+  "fields": {
+   "company_name": "Oleodinamica Ferri S.r.l.",
+   "document_number": "FT-2026-1096",
+   "issue_date": "2026-11-28",
+   "due_date": null,
+   "purchase_order": "45003013",
+   "tax_id": "IT41619429016",
+   "currency": "EUR",
+   "subtotal": "14268.42",
+   "tax_amount": "3139.05",
+   "total_amount": "17407.47"
+  }
+ }
+]
