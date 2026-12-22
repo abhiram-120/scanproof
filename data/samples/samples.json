@@ -1,0 +1,32 @@
+[
+ {
+  "file": "1-marchand.jpg",
+  "name": "Fonderie Marchand",
+  "about": "French, ordinary scan"
+ },
+ {
+  "file": "2-ferri.jpg",
+  "name": "Oleodinamica Ferri",
+  "about": "Italian, the total is wrong"
+ },
+ {
+  "file": "3-ferri-no-po.jpg",
+  "name": "Oleodinamica Ferri, second",
+  "about": "Italian, no purchase order"
+ },
+ {
+  "file": "4-northgate.jpg",
+  "name": "Northgate Fasteners",
+  "about": "English, rough photocopy"
+ },
+ {
+  "file": "5-penrose.jpg",
+  "name": "Penrose Hydraulics",
+  "about": "English, some print is unreadable"
+ },
+ {
+  "file": "6-marchand-again.jpg",
+  "name": "Fonderie Marchand, resent",
+  "about": "The first invoice, scanned again"
+ }
+]
