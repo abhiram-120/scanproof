@@ -1,0 +1,501 @@
+{
+ "split": "test",
+ "engine": "rules",
+ "invoices": 60,
+ "fields": 600,
+ "right": 563,
+ "accuracy": 93.8,
+ "wrong": 37,
+ "slipped": 2,
+ "asked_person": 31,
+ "ready_without_edits": 23,
+ "ready_and_fully_right": 23,
+ "traps": {
+  "bad_total": {
+   "n": 7,
+   "caught": 5
+  },
+  "missing_po": {
+   "n": 7,
+   "caught": 7
+  },
+  "bad_vat": {
+   "n": 7,
+   "caught": 7
+  }
+ },
+ "by_field": {
+  "company_name": {
+   "ok": 56,
+   "n": 60
+  },
+  "document_number": {
+   "ok": 55,
+   "n": 60
+  },
+  "issue_date": {
+   "ok": 56,
+   "n": 60
+  },
+  "due_date": {
+   "ok": 59,
+   "n": 60
+  },
+  "purchase_order": {
+   "ok": 55,
+   "n": 60
+  },
+  "tax_id": {
+   "ok": 57,
+   "n": 60
+  },
+  "currency": {
+   "ok": 60,
+   "n": 60
+  },
+  "subtotal": {
+   "ok": 57,
+   "n": 60
+  },
+  "tax_amount": {
+   "ok": 55,
+   "n": 60
+  },
+  "total_amount": {
+   "ok": 53,
+   "n": 60
+  }
+ },
+ "by_group": {
+  "A": {
+   "ok": 83,
+   "n": 90
+  },
+  "B": {
+   "ok": 89,
+   "n": 90
+  },
+  "C": {
+   "ok": 83,
+   "n": 90
+  },
+  "D": {
+   "ok": 87,
+   "n": 90
+  },
+  "E": {
+   "ok": 68,
+   "n": 80
+  },
+  "F": {
+   "ok": 76,
+   "n": 80
+  },
+  "G": {
+   "ok": 77,
+   "n": 80
+  },
+  "de": {
+   "ok": 108,
+   "n": 120
+  },
+  "en": {
+   "ok": 107,
+   "n": 120
+  },
+  "fr": {
+   "ok": 119,
+   "n": 120
+  },
+  "it": {
+   "ok": 229,
+   "n": 240
+  },
+  "ordinary": {
+   "ok": 204,
+   "n": 220
+  },
+  "rough": {
+   "ok": 179,
+   "n": 200
+  },
+  "tidy": {
+   "ok": 180,
+   "n": 180
+  }
+ },
+ "seconds_median": 4.1,
+ "seconds_max": 7.3,
+ "errors": [
+  {
+   "file": "test_03.jpg",
+   "field": "tax_amount",
+   "printed": "3226.59",
+   "read": null,
+   "caught": true,
+   "why": "Not found on the page.",
+   "layout": "D",
+   "scan": "rough"
+  },
+  {
+   "file": "test_09.jpg",
+   "field": "purchase_order",
+   "printed": "ODA-03470",
+   "read": null,
+   "caught": true,
+   "why": "The label is printed here, but its value could not be read.",
+   "layout": "C",
+   "scan": "rough"
+  },
+  {
+   "file": "test_11.jpg",
+   "field": "tax_amount",
+   "printed": "513.13",
+   "read": null,
+   "caught": true,
+   "why": "The label is printed here, but its value could not be read.",
+   "layout": "E",
+   "scan": "ordinary"
+  },
+  {
+   "file": "test_11.jpg",
+   "field": "total_amount",
+   "printed": "3213.84",
+   "read": null,
+   "caught": true,
+   "why": "Not found on the page.",
+   "layout": "E",
+   "scan": "ordinary"
+  },
+  {
+   "file": "test_12.jpg",
+   "field": "total_amount",
+   "printed": "9921.32",
+   "read": null,
+   "caught": true,
+   "why": "Not found on the page.",
+   "layout": "F",
+   "scan": "rough"
+  },
+  {
+   "file": "test_25.jpg",
+   "field": "company_name",
+   "printed": "Alder Valve Company Ltd",
+   "read": null,
+   "caught": true,
+   "why": "Not found on the page.",
+   "layout": "E",
+   "scan": "rough"
+  },
+  {
+   "file": "test_25.jpg",
+   "field": "document_number",
+   "printed": "INV-03319",
+   "read": "2026",
+   "caught": false,
+   "why": "Read twice, same answer both times.",
+   "layout": "E",
+   "scan": "rough"
+  },
+  {
+   "file": "test_25.jpg",
+   "field": "issue_date",
+   "printed": "2026-09-05",
+   "read": null,
+   "caught": true,
+   "why": "Not found on the page.",
+   "layout": "E",
+   "scan": "rough"
+  },
+  {
+   "file": "test_25.jpg",
+   "field": "due_date",
+   "printed": "2026-11-04",
+   "read": null,
+   "caught": true,
+   "why": "The label is printed here, but its value could not be read.",
+   "layout": "E",
+   "scan": "rough"
+  },
+  {
+   "file": "test_25.jpg",
+   "field": "purchase_order",
+   "printed": "45003154",
+   "read": null,
+   "caught": true,
+   "why": "The label is printed here, but its value could not be read.",
+   "layout": "E",
+   "scan": "rough"
+  },
+  {
+   "file": "test_25.jpg",
+   "field": "tax_id",
+   "printed": "GB834000537",
+   "read": null,
+   "caught": true,
+   "why": "Not found on the page.",
+   "layout": "E",
+   "scan": "rough"
+  },
+  {
+   "file": "test_25.jpg",
+   "field": "tax_amount",
+   "printed": "2573.67",
+   "read": null,
+   "caught": true,
+   "why": "The label is printed here, but its value could not be read.",
+   "layout": "E",
+   "scan": "rough"
+  },
+  {
+   "file": "test_25.jpg",
+   "field": "total_amount",
+   "printed": "15442.02",
+   "read": null,
+   "caught": true,
+   "why": "Not found on the page.",
+   "layout": "E",
+   "scan": "rough"
+  },
+  {
+   "file": "test_34.jpg",
+   "field": "company_name",
+   "printed": "Oleodinamica Ferri S.r.l.",
+   "read": "i Oleodinamica Ferri S.r.l.",
+   "caught": true,
+   "why": "Two reads disagree. The second one saw “anna”.",
+   "layout": "G",
+   "scan": "rough"
+  },
+  {
+   "file": "test_35.jpg",
+   "field": "issue_date",
+   "printed": "2026-09-28",
+   "read": null,
+   "caught": true,
+   "why": "The label is printed here, but its value could not be read.",
+   "layout": "A",
+   "scan": "rough"
+  },
+  {
+   "file": "test_37.jpg",
+   "field": "company_name",
+   "printed": "Hartmann Werkzeugbau GmbH",
+   "read": "Werkzeugbau GmbH",
+   "caught": false,
+   "why": "Read twice, same answer both times.",
+   "layout": "C",
+   "scan": "ordinary"
+  },
+  {
+   "file": "test_37.jpg",
+   "field": "document_number",
+   "printed": "FT-2026-1668",
+   "read": "26-1668",
+   "caught": true,
+   "why": "Two reads disagree. The second one saw “126-1668”.",
+   "layout": "C",
+   "scan": "ordinary"
+  },
+  {
+   "file": "test_37.jpg",
+   "field": "total_amount",
+   "printed": "7495.01",
+   "read": null,
+   "caught": true,
+   "why": "The label is printed here, but its value could not be read.",
+   "layout": "C",
+   "scan": "ordinary"
+  },
+  {
+   "file": "test_38.jpg",
+   "field": "issue_date",
+   "printed": "2026-09-09",
+   "read": null,
+   "caught": true,
+   "why": "Not found on the page.",
+   "layout": "D",
+   "scan": "rough"
+  },
+  {
+   "file": "test_40.jpg",
+   "field": "tax_amount",
+   "printed": "2137.30",
+   "read": null,
+   "caught": true,
+   "why": "Not found on the page.",
+   "layout": "F",
+   "scan": "rough"
+  },
+  {
+   "file": "test_40.jpg",
+   "field": "total_amount",
+   "printed": "13386.26",
+   "read": null,
+   "caught": true,
+   "why": "Not found on the page.",
+   "layout": "F",
+   "scan": "rough"
+  },
+  {
+   "file": "test_41.jpg",
+   "field": "subtotal",
+   "printed": "14018.26",
+   "read": "14618.26",
+   "caught": true,
+   "why": "Read twice, same answer both times.",
+   "layout": "G",
+   "scan": "rough"
+  },
+  {
+   "file": "test_48.jpg",
+   "field": "purchase_order",
+   "printed": "45005388",
+   "read": null,
+   "caught": true,
+   "why": "Not found on the page.",
+   "layout": "G",
+   "scan": "ordinary"
+  },
+  {
+   "file": "test_50.jpg",
+   "field": "purchase_order",
+   "printed": "ODA-03268",
+   "read": null,
+   "caught": true,
+   "why": "Not found on the page.",
+   "layout": "B",
+   "scan": "rough"
+  },
+  {
+   "file": "test_52.jpg",
+   "field": "document_number",
+   "printed": "INV-04991",
+   "read": "INv-04991",
+   "caught": true,
+   "why": "Two reads disagree. The second one saw “wivoaoet”.",
+   "layout": "D",
+   "scan": "ordinary"
+  },
+  {
+   "file": "test_53.jpg",
+   "field": "tax_id",
+   "printed": "GB982995900",
+   "read": null,
+   "caught": true,
+   "why": "Not found on the page.",
+   "layout": "E",
+   "scan": "rough"
+  },
+  {
+   "file": "test_53.jpg",
+   "field": "subtotal",
+   "printed": "17964.13",
+   "read": null,
+   "caught": true,
+   "why": "Not found on the page.",
+   "layout": "E",
+   "scan": "rough"
+  },
+  {
+   "file": "test_54.jpg",
+   "field": "document_number",
+   "printed": "R002828",
+   "read": null,
+   "caught": true,
+   "why": "The label is printed here, but its value could not be read.",
+   "layout": "F",
+   "scan": "rough"
+  },
+  {
+   "file": "test_56.jpg",
+   "field": "document_number",
+   "printed": "FT-2026-1429",
+   "read": null,
+   "caught": true,
+   "why": "The label is printed here, but its value could not be read.",
+   "layout": "A",
+   "scan": "ordinary"
+  },
+  {
+   "file": "test_56.jpg",
+   "field": "issue_date",
+   "printed": "2026-11-29",
+   "read": null,
+   "caught": true,
+   "why": "The label is printed here, but its value could not be read.",
+   "layout": "A",
+   "scan": "ordinary"
+  },
+  {
+   "file": "test_56.jpg",
+   "field": "purchase_order",
+   "printed": "45004501",
+   "read": null,
+   "caught": true,
+   "why": "The label is printed here, but its value could not be read.",
+   "layout": "A",
+   "scan": "ordinary"
+  },
+  {
+   "file": "test_56.jpg",
+   "field": "subtotal",
+   "printed": "6118.36",
+   "read": null,
+   "caught": true,
+   "why": "Not found on the page.",
+   "layout": "A",
+   "scan": "ordinary"
+  },
+  {
+   "file": "test_56.jpg",
+   "field": "tax_amount",
+   "printed": "1346.04",
+   "read": null,
+   "caught": true,
+   "why": "The label is printed here, but its value could not be read.",
+   "layout": "A",
+   "scan": "ordinary"
+  },
+  {
+   "file": "test_56.jpg",
+   "field": "total_amount",
+   "printed": "7464.40",
+   "read": null,
+   "caught": true,
+   "why": "The label is printed here, but its value could not be read.",
+   "layout": "A",
+   "scan": "ordinary"
+  },
+  {
+   "file": "test_58.jpg",
+   "field": "company_name",
+   "printed": "Oleodinamica Ferri S.r.l.",
+   "read": null,
+   "caught": true,
+   "why": "Not found on the page.",
+   "layout": "C",
+   "scan": "ordinary"
+  },
+  {
+   "file": "test_58.jpg",
+   "field": "tax_id",
+   "printed": "IT89378875259",
+   "read": null,
+   "caught": true,
+   "why": "Not found on the page.",
+   "layout": "C",
+   "scan": "ordinary"
+  },
+  {
+   "file": "test_58.jpg",
+   "field": "total_amount",
+   "printed": "8808.77",
+   "read": null,
+   "caught": true,
+   "why": "The label is printed here, but its value could not be read.",
+   "layout": "C",
+   "scan": "ordinary"
+  }
+ ]
+}
