@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: scanproof
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/results
