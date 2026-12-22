@@ -2,9 +2,9 @@
 
 Reads the ten values off a scanned supplier invoice, checks the maths, and asks a person only about what it isn't sure of.
 
-![The review screen: the scan on the left with each value highlighted, the values on the right](docs/screen.png)
+![A 50-second walkthrough: a scan is read, a wrong total is caught, a stamped date is asked about, and a resent invoice is rejected](docs/demo.gif)
 
-[Watch the 50-second demo](docs/demo.mp4)
+[Still image](docs/screen.png) · [Video file](docs/demo.mp4)
 
 ## The problem
 
